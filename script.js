@@ -1,0 +1,3 @@
+function ubahTeks() {
+    alert("Mwahh");
+}
